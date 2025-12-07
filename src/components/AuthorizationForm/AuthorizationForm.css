@@ -1,0 +1,24 @@
+.authorization {
+    display: block;
+    text-align: center;
+}
+
+.authorization_form {
+    width: 460px;
+    height: 500px;
+
+    background-color: black;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+
+    padding: 15px;
+}
+
+.login label {
+    font-size: 24px;
+}
